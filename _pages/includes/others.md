@@ -14,4 +14,4 @@ I’ve had the pleasure of working with：
 - [Feixue Shao](https://scholar.google.com.hk/citations?hl=zh-CN&user=2_ivACIAAAAJ), Ph.D student, College of Mathematics, Taiyuan University of Technology (TYUT)
 - [Hangbei Cheng](https://chenghangbei0702.github.io/), PH.D student, School of Computer Science and Technology, Beijing Institute of Technology (BIT)
 - [Jia Shen](https://scholar.google.com.hk/citations?user=S0t8k88AAAAJ), PH.D student, School of Computer Science and Technology, Xi’an Jiaotong University (XJTU)
-
+- [Jingsong Su](https://scholar.google.com.hk/citations?user=42eUqaIAAAAJ&hl), Qihoo 360 Technology Co. Ltd.
